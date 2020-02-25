@@ -1,5 +1,7 @@
 # 개요
 이 문서는 동방 프로젝트를 함께 개발하는 개발자들을 위한 문서입니다. 
+문서의 가이드를 진행하기 전에 PC에 dongbang api가 설치되어 있어야합니다.
+준비가 되지 않은 경우 [Getting Start](https://github.com/YonghoChoi/depromeet-dongbang/wiki/Getting-Start)를 참고하여 진행하시기 바랍니다.
 
 # Postman 사용 가이드
 개발자들 간에는 사전에 Postman Team Workspace가 공유되어 있습니다. 다음 가이드는 이를 전제로 진행합니다.
