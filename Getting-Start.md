@@ -9,9 +9,12 @@
 ## Windows
 
 1. 몽고 DB 설치 파일 다운로드 페이지에서 MSI 파일을 다운로드 받습니다.
+![mongo install](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/mongo_install.png)
 1. 다운로드 받은 파일로 설치를 진행합니다.
-1. Release 페이지에서 최신 버전의 dongbag api 바이너리를 다운로드 받습니다.
+1. [Release](https://github.com/YonghoChoi/depromeet-dongbang/releases) 페이지에서 최신 버전의 dongbag api 바이너리를 다운로드 받습니다.
+![dongbang release](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/dongbang_release.png)
 1. 압축 해제 후 dongbang.exe 파일을 실행합니다.
+![dongbang api](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/dongbang_api.png)
 
 
 
