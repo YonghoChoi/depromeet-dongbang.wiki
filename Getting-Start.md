@@ -30,15 +30,15 @@ tar czvf dongbag-api-darwin-x-x.tar.gz
 ./dongbang-api
 ```
 1. 실행하고나면 신뢰할 수 없는 앱이라는 오류가 발생합니다.
+![dongbang release](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/undefined-app.png)
 1. Mac의 시스템 환경설정 -> 보안 및 개인 정보 보호 -> 일반 탭으로 이동하면 아래와 같은 메시지가 표시됩니다.
 ![dongbang release](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/system-setting.png)
-1. 확인 없이 허용 버튼을 클릭하여 앱을 허용 후 다시 dongbang-api를 실행합니다.
+1. 확인 없이 허용 버튼을 클릭하여 앱을 허용합니다.
+1. 이전과 동일하게 dongbang-api를 실행합니다.
 ```
 ./dongbang-api
 ```
+아래 경고창이 나타나면 열기를 눌러 실행합니다.
+![dongbang api](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/open-app.png)
 1. 아래 그림과 같이 정상적으로 실행됩니다.
 ![dongbang api](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/exec-dongbang-api.png)
-
-
-
-
