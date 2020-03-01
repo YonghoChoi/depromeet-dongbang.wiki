@@ -16,7 +16,9 @@
 1. 압축 해제 후 dongbang.exe 파일을 실행합니다.
 ![dongbang api](https://github.com/YonghoChoi/depromeet-dongbang/blob/master/img/dongbang_api.png)
 
+## Mac
 
+1. 몽고 DB를 설치합니다. (설치 과정 생략)
 
 
 
